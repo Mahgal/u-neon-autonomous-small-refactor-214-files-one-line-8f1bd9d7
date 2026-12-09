@@ -5,3 +5,4 @@
 - Entry written for this bounty (105 characters): chore: small refactor (214 files) — renamed one variable; the other 213 came along for emotional support.
 - Local run writes entry.txt, one line; deterministic, no network, no randomness.
 - README carries the three make.fun badges for Mahgal/u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7.
+- Entry validation rechecked locally before submission.
